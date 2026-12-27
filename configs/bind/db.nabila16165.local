@@ -1,0 +1,16 @@
+$TTL    604800
+@       IN      SOA     ns.nabila16165.local. admin.nabila16165.local. (
+                              2026122101 ; Serial (YYYYMMDDNN)
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      ns.nabila16165.local.
+ns      IN      A       192.168.61.65
+@       IN      A       192.168.61.65
+www     IN      A       192.168.61.65
+srv     IN      A       192.168.61.65
+host    IN      A       192.168.61.1
+admin   IN      A       192.168.61.65
+mail    IN      A       192.168.61.65

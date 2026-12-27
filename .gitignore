@@ -1,0 +1,13 @@
+.my.cnf
+config.php
+.admin_hash
+*.key
+*.pem
+id_ed25519
+id_ed25519.pub
+*.sql.gz
+backup/
+.env
+.DS_Store
+Thumbs.db
+*.bak

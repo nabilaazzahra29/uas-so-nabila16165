@@ -1,0 +1,22 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                   # SSH admin
+53                         ALLOW IN    Anywhere                   # DNS BIND9
+80/tcp                     ALLOW IN    Anywhere                   # HTTP Apache
+21/tcp                     ALLOW IN    Anywhere                   # FTP control
+40000:40100/tcp            ALLOW IN    Anywhere                   # FTP passive
+25/tcp                     ALLOW IN    Anywhere                   # SMTP Postfix
+143/tcp                    ALLOW IN    Anywhere                   # IMAP Dovecot
+22/tcp (v6)                ALLOW IN    Anywhere (v6)              # SSH admin
+53 (v6)                    ALLOW IN    Anywhere (v6)              # DNS BIND9
+80/tcp (v6)                ALLOW IN    Anywhere (v6)              # HTTP Apache
+21/tcp (v6)                ALLOW IN    Anywhere (v6)              # FTP control
+40000:40100/tcp (v6)       ALLOW IN    Anywhere (v6)              # FTP passive
+25/tcp (v6)                ALLOW IN    Anywhere (v6)              # SMTP Postfix
+143/tcp (v6)               ALLOW IN    Anywhere (v6)              # IMAP Dovecot
+
